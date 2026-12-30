@@ -4,15 +4,15 @@
 ![Inria](https://img.shields.io/badge/-INRIA-red) 
 ![Eurecom](https://img.shields.io/badge/-EURECOM-blue) <br> 
 [![Conference](https://img.shields.io/badge/MICCAI-2022-blue)](https://conferences.miccai.org/2022/en/)
-[![Journal](https://img.shields.io/badge/MEDIA-2024-green)](https://www.sciencedirect.com/journal/medical-image-analysis/vol/94/suppl/C)
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+[![Journal](https://img.shields.io/badge/MedIA-2024-green)](https://doi.org/10.1016/j.media.2024.103129)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 <br>
 ![Image Results](github_images/result.png)
 </div>
 
 ## Description
 
-This repository contains the official code of the research paper [Privacy Preserving Image Registration](https://arxiv.org/abs/2205.10120) pusblished at [MICCAI2022](https://conferences.miccai.org/2022/en/).<br>
+This repository contains the official code of the research paper [Privacy Preserving Image Registration](https://arxiv.org/abs/2205.10120) published at [MICCAI2022](https://conferences.miccai.org/2022/en/).<br>
 
 **NEWS 05-2024:**
 This repository contains part of the code published in the [Medical Image Analysis Journal](https://www.sciencedirect.com/science/article/abs/pii/S1361841524000549). The other privacy-preserving image registration algorithms are available in the following repository:
@@ -70,6 +70,21 @@ pages="130--140",
 isbn="978-3-031-16446-0"
 }
 ```
+
+**Journal version (Medical Image Analysis, 2024):**
+```bibtex
+@article{taiello2024privacy,
+  title     = {Privacy preserving image registration},
+  author    = {Taiello, Riccardo and {\"O}nen, Melek and Capano, Francesco and Humbert, Olivier and Lorenzi, Marco},
+  journal   = {Medical Image Analysis},
+  volume    = {94},
+  pages     = {103129},
+  year      = {2024},
+  publisher = {Elsevier},
+  doi       = {10.1016/j.media.2024.103129}
+}
+```
+
 ## MICCAI 2022 - Poster Presentation 🎥
 [![Watch the video](https://img.youtube.com/vi/bNg9xRER_Uk/maxresdefault.jpg)](https://youtu.be/bNg9xRER_Uk)</br>
 <p align="center">
